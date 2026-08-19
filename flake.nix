@@ -28,6 +28,7 @@
               nix
               coreutils
               findutils
+              gawk
             ];
             text = builtins.readFile ./nix-wormhole.sh;
           };
